@@ -1,0 +1,520 @@
+# A|Your Work as a Care Group Volunteer|your-work
+type: intro
+mat: Attendance register; The Volunteers' tablets, charged, with the MCH Register open; One arm-circumference (MUAC) tape for each pair
+game: Hello, Neighbor|Everyone stands or sits in a circle. One Volunteer turns to the person on her right, greets her by name and says one thing she is good at.;;That person greets the next one, repeats the names so far, and adds her own.;;Continue until everyone has been greeted. The group helps anyone who forgets a name.|A Volunteer greets her neighbors by name and is welcome in their homes. That is how our work begins.
+key: we meet twice a month, teach one lesson and visit each household once; we ask, measure, promote and refer; we keep what we hear private and report to the CHW
+story: Mokeira Is Chosen
+> Mokeira has two children and a small garden. When her neighbor's baby had diarrhea last year, Mokeira walked with her to the health facility.
+> The pregnant women and mothers of her Neighbor Group meet under the tree to choose their Volunteer. "Mokeira," says one. "She listens, and she does not carry our stories to other people." They all clap.
+> That evening Mokeira is worried. "I am not a nurse," she tells Agnes, the Community Health Worker (CHW). "What if they ask me something I do not know?"
+> Agnes says, "You will not work alone. Eleven other Volunteers are starting with you. We will meet twice a month, and I will come with you on one of your first visits. You will share what you learn, and you will send people for care when they need it."
+? Why did the women choose Mokeira?
+? What does your family think about your work as a Volunteer?
+? What worries you about this work?
+p: The women of the Neighbor Group choose Mokeira.
+p: "You will not work alone."
+page: Learn, Then Share
+p: We meet as a Care Group twice a month. We learn one new lesson each month.
+- Come to every meeting. The CHW teaches the month's lesson at the first one.
+- Practice the lesson with another Volunteer before you teach it.
+p: Each month, teach the lesson once to your Neighbor Group and visit each household in your cohort once.
+- The Neighbor Group is for pregnant women and mothers of children under two. Husbands and grandmothers are welcome.
+- The Register's Due list shows which household to visit, and when.
+p: Do each practice in your own home first.
+- Neighbors follow what they see you do.
+? What do you already do in your own home that your neighbors could learn from?
+i: Meetings.|Volunteers have no separate training course before they start. These two introductory lessons and the twice-monthly meetings are the training.
+page: At Every Visit: Ask, Measure, Promote, Refer
+p: Ask, and listen to the whole answer.
+- Read each question in the Register as it is written. Touch the answer the person gives.
+- Share the messages on the page that opens.
+p: Measure the child's upper arm with the MUAC tape.
+- Green means well nourished. Yellow or red means the child needs to be seen: tell the CHW, and refer the child.
+p: With a danger sign, refer first. Counsel on another day.
+- Stop the lesson. Help the family to leave at once, by day or night.
+- Call the CHW, so that she can follow up.
+? What would you say to a family that wants to wait until morning?
+i: MUAC.|MUAC is mid-upper arm circumference, a quick measure of whether a child from six months of age is too thin. The practical session on using the tape takes place at the second Care Group meeting. [Confirm the tape colors used by the project.]
+page: Keep Trust, and Report
+p: What you hear in a home stays private.
+- Share it only with the CHW and the health worker who need to know.
+p: Report to the CHW at every meeting. You do not diagnose, and you do not give medicine.
+- Tell her about births, deaths, sick children, referrals, and families who have moved.
+- Say "I do not know, but I will ask" when you are not sure.
+? How would you feel if a Volunteer repeated something you had told her?
+act: Find Your First Household
+1 In pairs, open the Register on your tablets and find the Due list.
+1 Find the first household on your list. Say the name to your partner, and why the household is due.
+1 Practice what you will say at the door: greet the family, say your name and that the group chose you as Volunteer, and ask whether this is a good time.
+1 Practice placing the MUAC tape on your partner's child, or on a rolled cloth, while the CHW watches.
+r: Leave time for every Volunteer to find her own list. Pair those who know tablets with those who do not.
+b: I do not have time.|Plan the visits for hours when families are at home. Visit houses that are close together on the same day.
+b: People will ask me for medicine.|Say, "I do not give medicine. I will help you to reach the person who does."
+b: My husband does not want me to visit other homes.|Invite him to a meeting so that he can ask the CHW his questions. Another Volunteer's husband may talk with him.
+b: I do not read well.|The pictures show the messages. Practice each lesson with a partner, and ask the CHW for help.
+c: I commit to come to both Care Group meetings every month.
+c: I commit to visit every household in my cohort this month and explain who I am.
+c: I commit to keep private what I hear in each home.
+c: I commit to build a handwashing place at my own home before I teach about it.
+
+# B|How to Teach a Lesson and Help a Family Change|how-to-teach
+type: intro
+mat: Attendance register; The Volunteers' tablets, with Lesson 1 and the MCH Register open; Two people ready to act in the role play
+game: Follow My Words|Say, "Follow my words. I will not show you, and I will not answer questions.";;Read once, without moving your hands: "Touch your left ear with your right hand. Touch your nose with your left hand. Now change hands: left hand to right ear, right hand to nose.";;Ask, "How did you do?" Then show each step slowly with your own hands, and let everyone try three times.|People learn best when they see a new thing and practice it, not only when they hear about it.
+key: follow the steps of the lesson in order; ask before you tell; agree on one small step and ask about it next time
+story: Two Visits
+> On her first visit to Kerubo, who has a new baby, Mokeira wants to share everything she has learned. "You must not give water. You must wash your hands. You must take him for vaccines. You must eat more." Kerubo looks at the floor. Bosibori, her mother-in-law, turns away.
+> Mokeira tells Agnes, "They did not listen." Agnes asks, "What did they tell you about their day?" Mokeira is silent. She had not asked.
+> On the next visit, Mokeira sits on the mat with them. "How are the nights?" she asks. Kerubo says, "He cries, and people tell me my milk is not enough." Mokeira listens. "You are feeding him day and night. That is hard work, and you are doing it well."
+> She shows one picture and asks what might help. Bosibori says, "I can cook in the evening, so that she can sit and feed him." Mokeira says, "That is a good step. I will ask you about it when I come again."
+? What was different between the first visit and the second?
+? Why did Bosibori offer to help on the second visit?
+? Have you ever helped an adult to learn something new? How did you do it?
+p: DON'T: Mokeira scolds, and lists everything Kerubo must do. {no}
+p: DO: Mokeira asks, listens, and agrees one step with the family. {yes}
+page: The Steps of a Group Lesson
+p: Begin with the game, then attendance and last month's commitments.
+- Games help people to relax and to remember.
+- Ask who was able to keep the commitment, and what helped.
+p: Read the story and ask the questions. Then show each picture and share its messages.
+- During the story questions, listen. Do not correct.
+- Ask, "What do you think these pictures mean?" before you explain.
+p: Do the activity, discuss barriers, practice in pairs, and ask for commitments.
+- People learn by doing.
+- Ask what might make the practice hard, and let the group find solutions.
+? Which step do you think will be hardest for you?
+i: When people already do the practice.|Spend less time on the reasons for it, and more time on what makes it hard to continue.
+page: The Steps of a Home Visit
+p: Greet the family. Invite the husband and the mother-in-law to sit in.
+- They often decide what food, money and time are available.
+p: Ask what the family does now. Praise what they do well. Show one page.
+- Follow the questions in the Register. Share only the page that opens.
+p: Agree on one small step, and ask about it at the next visit.
+- Let the family choose the step.
+- If it was not kept, ask what made it hard. Do not blame.
+? Who should sit in on the visit in the homes you know?
+i: Danger signs.|When a visit finds a danger sign, the Register shows no counseling pages. Help the family to leave for the health facility at once.
+page: What Helps People Change
+p: People change in small steps, and when someone they trust has done it before them.
+- One step that the family chooses is worth more than ten that you choose.
+- Ask, "Who do you know who does this? What helped her?"
+p: People continue when others notice and praise them.
+- Praise every step, even a small one.
+- Tell the group what is working, with the family's permission.
+? What change have you made in your own life? Who helped you?
+act: The DO Visit
+1 Two people act the second visit from the story. The CHW plays Mokeira.
+1 Ask, "What did you see Mokeira do?" The group names the steps: she sat down, asked, listened, praised, showed one picture, and agreed one step.
+1 In pairs, open one counseling page in the Register. One is the Volunteer and the other is Kerubo. Practice the DO visit.
+1 Change roles. Continue until each Volunteer has done the visit once.
+r: Ask before you tell.
+r: One page and one step are enough for one visit.
+b: If I do not tell them everything, they will not know it.|There are 17 group lessons and a home visit every month. A person who hears ten things at once often does none of them.
+b: Older people will not play games.|Choose a game that can be played sitting down. Ask an elder to lead it.
+b: Someone says something that is wrong.|Listen during the story questions. The picture messages that follow give the correct information.
+b: A mother does not want to make a commitment.|Thank her, and do not press. Ask again at the next visit.
+c: I commit to ask what the family does now before I give a message.
+c: I commit to praise one thing at every visit.
+c: I commit to ask about the last commitment at every visit and meeting.
+c: I commit to practice each lesson with a partner before I teach it.
+
+# 1|Start Antenatal Care Early, and Go Together|antenatal-care
+others: husbands, and mothers-in-law
+mat: Attendance register; Antenatal cards brought by the pregnant women; A calendar for the coming months
+game: Pass the Good News|Sit in a circle. The first person whispers to her neighbor, "Kerubo is going to the health facility on Tuesday with Ombati.";;Each person whispers it to the next. The last person says it aloud.;;Compare it with the first message, and play once more with everyone speaking clearly.|News changes as it passes along. Today we will hear about care in pregnancy from the people who give it.
+key: start antenatal care in the first three months; go eight times and take the card; the husband goes to at least one contact
+story: Kerubo Does Not Wait
+> Kerubo has missed two monthly bleedings. She thinks she is pregnant, but she plans to wait until it shows. Her mother-in-law, Bosibori, waited six months in her day.
+> In the garden, her neighbor Nyaboke says, "I went early. The nurse found that my blood was weak, and there was still time to make it strong. Mogaka came with me."
+> Kerubo is worried about telling Bosibori so soon. That night she tells Ombati first, and together they tell his mother. Bosibori is silent for a moment. "In my day there was no nurse to go to," she says. "Go."
+> On market day Ombati and Kerubo go to the health facility together. The nurse greets them both. "You came early," she says. "That is the best gift for this baby."
+? Why did Kerubo plan to wait?
+? When do women here usually go for their first antenatal visit?
+? Who in your family needs to know about a pregnancy before a woman can go?
+p: "I went early. The nurse found the problem in time."
+p: Kerubo and Ombati go together, and the nurse welcomes them.
+page: Start Early, and Go Eight Times
+p: Go as soon as you know you are pregnant, in the first three months. =anc
+- The health worker checks your blood pressure, your blood and the growth of the baby, so that problems are found early.
+p: Eight contacts in the pregnancy is the aim. Take your card every time.
+- Ask for the date of the next contact before you leave.
+- If you have started late, go now. Every contact helps.
+p: The husband goes to at least one contact.
+- He learns the danger signs and helps to make the birth plan.
+- If he cannot go, he can pay for transport, care for the other children, or remind her of the date.
+? Which day would be easiest for you to go?
+? What would help husbands here to come?
+i: Eight contacts.|The World Health Organization recommends at least eight antenatal contacts, with the first in the first 12 weeks of pregnancy. [Follow the national schedule where it differs.]
+page: What Happens at the Contact
+p: A small blood test shows whether your blood is strong.
+- Weak blood makes you tired, and makes bleeding at the birth more dangerous. It can be treated.
+p: Every pregnant woman is offered an HIV test. =hiv
+- The test and the result are private. Your partner can be tested too.
+- If a woman has HIV, medicine taken every day keeps her healthy and protects her baby from the virus.
+p: The tetanus vaccine protects you and your baby. =td
+- Tetanus kills newborn babies.
+- A woman who has not been vaccinated before needs two doses in this pregnancy, at least four weeks apart. The nurse looks at your card to see which doses you still need.
+? What questions would you like to ask the nurse?
+act: My Next Contact
+1 Ask each pregnant woman to look at her card and say the date of her next contact. Help anyone who has no date to choose a day this week.
+1 In pairs, practice asking a husband to come. One person is the wife and the other is the husband, who says, "That is women's business."
+1 Ask two pairs to show the group what worked.
+r: A woman who thinks she may be pregnant can go now. She does not need to wait until it shows.
+b: I do not want people to know so early.|The visit is private. You choose whom to tell. Tell one person who will support you.
+b: The facility is far, and transport costs money.|Go on market day, or with another pregnant woman. Put a little aside each week.
+b: My husband says it is women's business.|Tell him that the nurse wants to speak with him too. Ask a husband who has gone to talk with him.
+b: They make us wait a long time.|Ask which day is less busy. Go early in the morning.
+b: I am afraid of the HIV test.|The result is private, and treatment works. Knowing early protects the baby.
+c: I commit to go for my first antenatal contact this week.
+c: I commit to go on the date written on my card.
+c: I commit to go with my wife to her next contact.
+c: I commit to encourage my daughter-in-law to go early.
+
+# 2|Eating Well, Daily Tablets and the Net|eating-tablets-net
+others: husbands, and mothers-in-law
+mat: Attendance register; From each household: one local food that is in season; A mat or clean cloth; A strip of iron and folic acid tablets to show, if the CHW has one
+game: Market Basket|Sit in a circle. The first person says, "I went to the market and bought eggs.";;The next person repeats it and adds another food. Continue round the circle.;;The group helps anyone who forgets. Start again after ten foods.|We named many foods. Today we will see which of them help a pregnant woman and her baby.
+key: one extra meal or snack every day in pregnancy; one iron and folic acid tablet every day; sleep under a treated net every night
+story: Who Eats Last?
+> Kerubo is five months pregnant. She serves everyone else and eats what is left. The tablets from the nurse upset her stomach, so she has stopped taking them.
+> When Agnes visits, Bosibori says, "She must not eat too much. A big baby is hard to deliver." Agnes nods. "Many people have told me that. The nurses see something different. When a mother eats well, she is stronger at the birth. No food is forbidden to her."
+> Then Agnes asks Kerubo about the tablets. "Try taking one at bedtime, with a little food," she says.
+> The next evening Bosibori fills a plate and gives it to Kerubo first. "Eat," she says. "I want a strong grandchild." At bedtime Ombati brings the tablets and a cup of water.
+? Why had Kerubo stopped taking her tablets?
+? In your home, who eats first, and who eats last?
+? Which foods do people here say a pregnant woman should not eat?
+p: Kerubo eats last and least, and has stopped her tablets.
+p: Bosibori gives Kerubo a full plate, and serves her first.
+page: Eat More, and Many Kinds of Food
+p: Eat one extra meal or snack every day while you are pregnant. =meal
+- Eat two extra while you are breastfeeding.
+p: Eat many kinds of food each day.
+- Beans or groundnuts, eggs, fish or meat, milk, dark green leaves, and orange fruits and vegetables.
+p: No food is forbidden to a pregnant woman.
+- Eating well does not make the birth harder.
+? What extra food could you eat tomorrow, from what you have at home?
+i: Alcohol.|Alcohol harms the baby at any stage of pregnancy. Encourage a pregnant woman not to drink any.
+page: One Tablet Every Day, and a Net Every Night
+p: Take one iron and folic acid tablet every day of the pregnancy. =ifa
+- It builds strong blood, which protects you if you bleed at the birth, and helps the baby to grow.
+- If it upsets your stomach, take it with food or at bedtime. Dark stools are normal.
+p: Collect more tablets before they run out.
+- Keep them where you will see them each evening, and out of the reach of children.
+p: Sleep under a treated net every night, all night. =itn
+- In pregnancy, malaria causes weak blood, and babies born too small or too early.
+- Tuck the net in, and repair holes when you see them.
+? Who could remind you about your tablet each evening?
+? Who sleeps under a net in your home?
+i: Malaria.|[Leave out the net where the Register's malaria setting is off.] In malaria areas the nurse also gives pregnant women medicine to prevent malaria. Encourage them to accept it.
+i: Iron tablets and children.|Swallowing many iron tablets can poison a child. Always store them high up or locked away.
+act: Build an Extra Meal
+1 Ask everyone to put her food on the mat.
+1 Sort the foods together: those that fill us, beans and nuts, animal foods, green leaves, and orange fruits and vegetables.
+1 Ask a pregnant woman to choose foods from the mat for one extra meal. The group suggests what to add.
+1 Ask, "Which of these could you eat this week without buying anything?"
+r: The extra meal comes from ordinary family food.
+b: There is not enough food for an extra meal.|Add a snack from what you have: a banana, groundnuts, an egg or an avocado. Ask the family to keep it for her.
+b: The tablets make me feel sick.|Take them with food or at bedtime. If it continues, tell the nurse, and do not stop.
+b: It is too hot under the net.|Hang it so that air can move, and open what you can. Try it for one week.
+b: My mother-in-law says a big baby is hard to deliver.|Invite her to the next lesson, or ask her to sit in at the home visit.
+c: I commit to eat one extra snack every day.
+c: I commit to take my tablet every night at bedtime.
+c: I commit to serve my wife or daughter-in-law first.
+c: I commit to hang the net and leave it up.
+
+# 3|Danger Signs in Pregnancy|danger-signs-pregnancy
+others: husbands, mothers-in-law, and fathers-in-law
+mat: Attendance register; A cloth to use as a wrap in the acting; The phone number of the nearest facility and of a motorcycle taxi rider
+game: Go at Once!|Everyone sits. The leader calls out things that happen in a day, for example "The hen lays an egg" or "The soup is burning!";;If it can wait, everyone says "Later." If it cannot wait, everyone claps once and says "Go at once!";;Take turns to be the leader.|Some things can wait. Today we will learn the signs in pregnancy that cannot.
+key: know the danger signs in pregnancy; go at once, by day or night; decide now who takes her if the husband is away
+story: The Night Ombati Was Away
+> Kerubo is seven months pregnant. Ombati has gone to another town for work. In the night Kerubo wakes with a terrible headache. Her face and hands are swollen, and she cannot see clearly.
+> Bosibori wants to wait. "Ombati will be back tomorrow. He should decide."
+> But Ombati had spoken with his father before he left. "If anything happens," he had said, "do not wait for me."
+> The father-in-law calls the motorcycle rider and pays him. Bosibori rides behind Kerubo and holds her. At the facility the nurse gives her medicine at once. "You came in time," she says.
+> When Ombati returns, he takes his father's hand. "Thank you for not waiting," he says.
+? What signs did Kerubo have?
+? Why did the family not wait for Ombati?
+? In your home, who decides when a woman goes to the facility? What happens if that person is away?
+p: A severe headache, a swollen face, and eyes that cannot see clearly.
+p: The father-in-law pays the rider. No one waits.
+page: Know the Danger Signs
+p: Any bleeding from the vagina.
+- Bleeding in pregnancy is never normal, even without pain.
+p: Severe headache, blurred vision, fits, or swelling of the face and hands.
+- These can be signs of dangerously high blood pressure. Fits can kill the mother and the baby.
+p: Fever, or severe pain in the belly.
+- An infection or a problem with the womb needs treatment the same hour.
+? Which of these signs have you seen or heard of here?
+? What did the family do?
+page: Go at Once, by Day or Night
+p: Waters breaking before labor, or the baby moving less than usual or not at all.
+- The nurse can check the baby. Do not wait to see whether the baby moves later.
+p: For any danger sign, go to the health facility at once. =pdanger
+- Do not wait for morning. Do not try herbs or other treatment first.
+p: Decide today who will take her if the husband is away.
+- Everyone in the home should know that they may act without waiting for permission.
+? Who would take you, and how would you travel at night?
+i: Other reasons to go.|A woman who feels very weak, has trouble breathing, or has signs of labor before the ninth month should also go at once. If you are not sure, go.
+act: Name the Sign
+1 Act out one danger sign without speaking, for example holding your head and squinting.
+1 The group names the sign and calls out "Go at once!"
+1 Continue through all the signs. Invite others to act.
+1 Ask each woman to say who will take her to the facility, and who will take her if that person is away.
+r: One danger sign is enough. Do not wait for a second.
+b: My husband must give permission.|Talk with him today, while everyone is well. Agree that no one waits.
+b: We have no money at night.|Agree with the rider now that he will be paid afterwards, or keep a small amount only for this.
+b: People say the headache is from worry or from a curse.|The nurse can check your blood pressure in a few minutes. Go, and find out.
+b: The facility may be closed at night.|Ask now which facility is open at night, and save its number.
+c: I commit to tell my family the danger signs tonight.
+c: I commit to agree with my husband who will take me if he is away.
+c: I commit to save the rider's number in my phone.
+c: I commit to act without waiting if my daughter-in-law has a danger sign.
+
+# 4|The Birth Plan, and Birth at the Health Facility|birth-plan
+others: husbands, mothers-in-law, and fathers-in-law
+mat: Attendance register; Five small stones for each pregnant woman; A small tin or jar with a slot in the lid
+game: Pack the Bag|Sit in a circle. The leader says, "We are going to the facility for the birth. I am packing a clean cloth.";;Each person adds one thing the mother or the baby will need, and repeats the last three things.;;Stop when the bag is full.|A bag that is packed early is one less worry when labor starts. Today we will plan the rest.
+key: plan where, how, money, who and when; give birth at the health facility; stay at least 24 hours
+story: The Plan That Worked
+> In her eighth month Kerubo sits with Ombati, his parents and Agnes. "Nyaboke had her baby at the facility," Kerubo says. "She told me how they planned it."
+> They make their own plan. Ombati saves the rider's number. Each week they put a few coins in a tin, and the father-in-law adds a banknote. Bosibori will go with Kerubo. Nyaboke will mind the home.
+> One night labor starts. Ombati calls the rider. The bag is ready by the door. No one has to look for money, and no one has to ask what to do.
+> At the facility the nurse opens the door. "Come in," she says. "We are ready for you."
+? What did the family plan before the birth?
+? What would have happened that night without the plan?
+? Where do women here give birth? Why do they choose that place?
+p: The family plans together, and saves a little each week. =plan
+p: Labor starts at night, and the plan works.
+page: Make the Plan Now
+p: Agree which facility, and how you will travel by day or by night.
+- Save the rider's number. Have a second person to call.
+p: Put a little money aside each week.
+- Start early. A few coins a week add up before the birth.
+p: Agree who will go with you, and who will stay with the home and the children.
+- Pack the bag: clean cloths for the baby, clothes and pads for the mother, a hat, and your card.
+? Which part of your plan is ready? Which part is not?
+page: Give Birth at the Health Facility
+p: Leave as soon as labor starts or the waters break.
+- First births can also be quick. Do not wait at home to be sure.
+p: Skilled staff and medicines are ready if there is bleeding or a difficult birth.
+- No one can tell beforehand which birth will have a problem.
+p: Stay at least 24 hours after the birth.
+- Most deaths of mothers and newborns happen in the first days. The nurse checks you both, and helps with breastfeeding.
+? What help does the facility have that a home does not?
+? What would make a woman here feel welcome at the facility?
+i: If the birth happens on the way or at home.|Keep the mother and baby warm and together, put the baby to the breast, and go to the facility at once for a check. The Volunteer calls the CHW.
+act: Five Stones
+1 Give each pregnant woman five stones. Each stone is one part of the plan: where, how, money, who, and when to leave.
+1 Each woman says her answer for each part aloud and puts down that stone.
+1 For any stone still in her hand, the group helps her to find an answer.
+1 Ask husbands and mothers-in-law to say which stone they will take care of.
+r: A plan that only the mother knows is not finished. Tell the whole family.
+b: We cannot save that much.|Start with a coin a week. Ask whether the facility charges for births, because many do not.
+b: Labor may start at night, with no transport.|Agree with a rider now. If home is far, stay with a relative near the facility in the last weeks.
+b: The nurses are not kind.|Go to antenatal contacts, so that you know each other. Take someone with you. Tell the CHW about any bad treatment.
+b: My mother gave birth at home, and all was well.|Many births go well. When one does not, there are only minutes to act.
+c: I commit to save the rider's number this week.
+c: I commit to put one coin in the tin every week.
+c: I commit to pack the bag before the ninth month.
+c: I commit to go with her when labor starts.
+
+# 5|The First Hour: Skin to Skin and the First Milk|first-hour
+others: mothers-in-law, husbands, and anyone who will be at the birth
+mat: Attendance register; A doll or a rolled cloth; Two clean cloths and a small hat
+game: Warm Hands|Stand or sit in a circle. Rub your own hands together until they are warm.;;Place your warm palms against the palms of the people on each side. Feel the warmth pass.;;Do it once more, slowly.|Warmth passes from one body to another. A mother's chest is the warmest place for a newborn.
+key: dry the baby and lay the baby skin to skin; put the baby to the breast within the first hour and give all the first yellow milk; give nothing else
+story: The Cup That Went Home
+> Baraka is born at the health facility just before dawn. The nurse dries him and lays him on Kerubo's bare chest, under a warm cloth.
+> Bosibori arrives with a cup of warm sugar water. "I gave this to all my children," she says. "It cleans the stomach."
+> The nurse smiles. "You came with love for him. His mother already has what he needs. This thick yellow milk is his first protection against illness."
+> Kerubo is worried. "There is so little." The nurse shows her a few drops. "His stomach is very small today. This is enough. When he suckles, more will come."
+> Baraka finds the breast. Bosibori watches him for a while. Then she puts the cup back in her basket.
+? What did Bosibori bring, and why?
+? What helped Bosibori to change her mind?
+? What do families here give a baby in the first hours after birth?
+p: Bosibori brings sugar water, as was done for her children.
+p: Bosibori puts the cup away.
+page: Warm and Dry, on the Mother's Chest
+p: The baby is dried straight away.
+- A wet baby loses heat fast, even in a warm place.
+p: The baby lies skin to skin on the mother's chest, covered with a cloth and a hat.
+- Her body keeps the baby warm, steadies the baby's breathing, and helps breastfeeding to start.
+- Keep the baby's face visible and the nose and mouth clear.
+p: The first bath waits at least 24 hours.
+- Wipe off blood with a cloth. The white cream on the skin protects the baby.
+? Where is a baby usually put just after the birth here?
+page: The First Milk, and Nothing Else
+p: Put the baby to the breast within the first hour. =eibf
+- Early suckling helps the milk to come. It also helps the womb to tighten, and reduces bleeding.
+- Ask the nurse to help the baby to attach.
+p: Give all of the thick yellow milk. It is the baby's first protection.
+- A small amount is enough on the first day.
+p: Give nothing else: no water, sugar water, herbs or other milk.
+- Other drinks carry germs, and fill the baby's small stomach.
+? What could you say to a visitor who brings a drink for the baby?
+i: Birth by operation.|A mother who has had an operation can also breastfeed. She needs help to hold the baby.
+i: Mothers with HIV.|A mother with HIV who takes her medicine every day can breastfeed. The nurse will advise her and give the baby medicine.
+act: Dry, Skin to Skin, Cover, Breast
+1 Use a doll or a rolled cloth as the newborn. Show the four steps: dry, lay on the bare chest (over clothes for this practice), cover with a cloth and hat, and put to the breast.
+1 In pairs, practice the four steps, and say each one aloud.
+1 One person comes with a cup of sugar water. The pair practices a kind answer.
+r: The baby stays on the mother's chest for at least the first hour, without being taken away to be weighed or washed.
+b: The yellow milk looks dirty.|It looks different because it is rich. It protects the baby like a first vaccine.
+b: There is no milk on the first day.|A few drops are enough for a newborn. Suckling brings more.
+b: Elders say the baby must be washed at once.|Tell them that the nurse asked the family to wait one day, to keep the baby warm.
+b: The nurse may take the baby away.|Say during antenatal care that you want the baby on your chest. The person who goes with you can remind the staff.
+c: I commit to ask the nurse to lay my baby on my chest.
+c: I commit to give all the first milk.
+c: I commit to bring no other drink for the baby.
+c: I commit to wait one day before the first bath.
+
+# 6|Caring for the Newborn at Home|newborn-at-home
+others: grandmothers, husbands, and relatives who visit a new baby
+mat: Attendance register; Soap, a jug of water and a basin; A doll or a rolled cloth with a short piece of string as the cord; A wide cloth for tying the baby skin to skin
+game: Pass the Baby|Sit in a circle. Pass a rolled cloth round as if it were a sleeping newborn, while everyone hums.;;Each person holds the head with care, and says one word for how a newborn should feel, for example "warm."|A newborn passes through many hands. Today we will learn how those hands can protect the baby.
+key: put only the gel from the facility on the cord, or keep it clean and dry; wash hands with soap before touching the baby; keep the baby warm
+story: The Tin of Ash
+> On Baraka's second day at home, relatives come to see him. An aunt brings a small tin of ash. "For his cord," she says. "It dries quickly with this."
+> Kerubo remembers what the nurse told her. She holds up a small tube. "Thank you, Aunt. The nurse gave us this gel. It is the only thing we are putting on."
+> The aunt looks at Bosibori. Bosibori says, "I used ash too. We used what we had. Now there is something better."
+> At the door Ombati has hung a jerrycan with a tap and a piece of soap. "Everyone washes before they hold him," he says, and he washes first.
+> Nyaboke laughs. "Our first was born small. Mogaka held her against his chest for hours. Now she runs everywhere."
+? What did the aunt bring? How did Kerubo answer her?
+? What do people here put on a newborn's cord?
+? Who holds a new baby in the first week?
+p: "Thank you, Aunt. This gel is the only thing we are putting on."
+p: Everyone washes their hands before they hold the baby.
+page: A Clean Cord, and Clean Hands
+p: Put only the chlorhexidine gel from the facility on the cord, once a day for seven days. =cord
+- If you have none, keep the cord clean and dry.
+- Fold the nappy below the cord. Keep the gel away from the baby's eyes and ears.
+p: DON'T put on anything else: no ash, oil, herbs, dung or powder. {no}
+- They cause infection, which can kill a newborn.
+p: Wash your hands with soap before you touch the baby.
+- Ask every visitor to do the same. Someone who is ill should visit later.
+? What could you say to a relative who brings something for the cord?
+i: The gel.|Chlorhexidine is a germ-killing gel for the skin and cord only. In the eyes it can cause serious harm. Check the tube, because it can look like an eye ointment. [For review: whether the project's facilities supply the gel, and the national advice on cord care.]
+page: Keep the Baby Warm
+p: Cover the baby's head, and keep the room warm.
+- Feel the feet. If they are cold, the baby needs more warmth.
+- Lay the baby to sleep on the back, with nothing over the face.
+p: Fathers and grandmothers can hold the baby skin to skin too. =warm
+- It needs only a cloth and a hat.
+p: A small or early baby needs skin to skin most of the day and night.
+- Tie the baby upright on the chest with a wide cloth. Feed often.
+- A small or early baby should be checked by the nurse, who shows the mother how to do this.
+? Who in your home would take a turn?
+act: Clean Hands, Clean Cord, Warm Baby
+1 Show handwashing with soap and poured water: palms, backs, between the fingers, thumbs and nails. Everyone washes.
+1 Using the doll, practice the cord: wash hands, put gel on the tip and the base of the string, and fold the nappy below it.
+1 Tie the doll skin to skin on a volunteer's chest, over her clothes. If a man is present, invite him to try.
+r: Wash first, every time.
+b: The cord takes too long to fall off.|It may take one to two weeks. This is normal while it is clean and has no redness, smell or pus.
+b: Grandmothers expect us to use the traditional treatment.|Thank them, and show them the gel. Ask the CHW to explain it at a visit.
+b: We have no soap.|Buy one small piece and keep it only for handwashing beside the baby's room.
+b: People will laugh at a man who holds a baby.|Ask a father who has done it to talk about it.
+c: I commit to put nothing on the cord except the gel.
+c: I commit to hang a handwashing place by the door before the baby comes.
+c: I commit to hold the baby skin to skin every day.
+c: I commit to ask visitors to wash their hands.
+
+# 7|Danger Signs after the Birth, and the Checks for Mother and Baby|danger-signs-after-birth
+others: grandmothers, husbands, and fathers-in-law
+mat: Attendance register; Small stones or beans, in two colors; Cards brought by mothers who have recently given birth
+game: Mother or Baby?|Everyone sits. The leader calls out something that belongs to a mother or to a baby, for example "a small hat" or "a market basket.";;For the mother, put your hands on your shoulders. For the baby, rock your arms.;;Go faster each time.|After a birth we look after two people. Today we will learn when each of them needs help.
+key: know the danger signs in the newborn and in the mother; go at once, by day or night; go for a check within two days, at one week and at six weeks
+story: The Baby Who Stopped Feeding
+> On the third day Agnes visits Kerubo and Baraka. She checks them both. "You are doing well," she says, and she tells them which signs to watch for.
+> That night there is a knock on the door. A neighbor's baby, four days old, has stopped feeding and feels cold. The grandmother says, "Let him sleep. We will see in the morning."
+> Mokeira, the Volunteer, has come too. "Agnes told us about this," she says. "A baby who stops feeding cannot wait."
+> Kerubo gives them the rider's number from her own birth plan. The young mother holds the baby skin to skin under her wrap, and they leave at once.
+> Three days later they come home. The baby is feeding well. The grandmother holds Mokeira's hands. "Next time," she says, "I will be the first to say go."
+? What signs did the neighbor's baby have?
+? What did the grandmother want to do? What changed?
+? What do families here do when a newborn does not feed?
+p: The baby has stopped feeding and feels cold. "Go now."
+p: The baby is treated in time.
+page: Danger Signs in the Newborn
+p: Not feeding, fast or difficult breathing, or moving only when touched. Go at once, day or night. =ndanger
+- Illness in a newborn can become deadly within hours.
+p: Feels hot, or feels cold. Fits.
+- Warm a cold baby skin to skin on the way to the facility.
+p: A cord that is red or has pus. Yellow skin or eyes in the first day, or yellow palms and soles.
+- Do not put anything on the cord to treat it. Go.
+? Can you say three danger signs in a newborn?
+page: Danger Signs in the Mother, and the Checks
+p: Heavy bleeding, fever, bad-smelling discharge, severe belly pain, severe headache, fits, or trouble breathing. Go at once. =mdanger
+- Heavy bleeding means soaking more than one pad in an hour, or passing large clots.
+- These signs matter for the first six weeks.
+p: Mother and baby both need a check within two days of the birth, at one week and at six weeks. =pnc
+- Go even when you both feel well. That is when small problems are found.
+p: The CHW also visits at home in the first week.
+- Tell her or the Volunteer as soon as the baby is born.
+? Who will take you to your check, and on which day?
+i: Sadness after the birth.|Many mothers feel tearful in the first days. A mother who stays very sad, cannot sleep or care for herself, or has thoughts of harming herself or the baby needs help the same day. Do not leave her alone. Call the CHW.
+i: Dates of the checks.|[For review: the World Health Organization advises care for 24 hours at the facility after birth, then checks at 48 to 72 hours, between days 7 and 14, and in week six. Align with the national schedule.]
+act: Sort the Signs
+1 Use beans of one color for the baby and another for the mother. Read out one danger sign.
+1 Each person holds up the bean for the baby or for the mother. For some signs, such as fits, both are correct.
+1 After each sign everyone says, "Go at once!"
+1 Ask each mother who has recently given birth when her next check is due. Help her to find the date on the card.
+r: You do not need to be sure. If you are worried about a newborn, go.
+b: A new mother should not leave the house for 40 days.|Ask the elders to make an exception for the check. The baby and mother travel covered and warm.
+b: It is night, and the road is dark.|Call the rider from the birth plan. Neighbors go together with a torch.
+b: We went once, and they sent us home.|You were right to go. Go again if the sign comes back.
+b: I feel well, so why should I go?|Some problems, such as high blood pressure, have no feeling at first.
+c: I commit to teach my family three danger signs in a newborn.
+c: I commit to go for my next check on the date on my card.
+c: I commit to help a neighbor to leave at once, even at night.
+c: I commit to be the first to say "go."
+
+# 8|Only Breast Milk for Six Months|only-breast-milk
+others: grandmothers, husbands, and people who mind the baby
+mat: Attendance register; A cup; A doll or a rolled cloth
+game: Yes, Thank You; No, Thank You|In pairs, one person offers the other something, for example "Have some tea.";;The other accepts or declines in a friendly way. Try to decline without giving offense.;;Change roles. Ask who had the kindest "no."|Saying a kind "no" is a skill. A mother needs it when people offer things to her baby.
+key: give only breast milk for six months, not even water; feed day and night, at least eight times; more suckling makes more milk
+story: A Hot Day
+> Baraka is six weeks old. The day is hot, and he is crying. Bosibori fetches a cup of water. "He is thirsty," she says. "Look at this heat."
+> A visitor adds, "He cries because the milk is not enough."
+> Kerubo puts Baraka to the breast. "The nurse says my milk has all the water he needs," she says. "Even today."
+> Agnes comes that week with her scale. Baraka has grown well. "This is from your milk alone," Agnes tells them. Bosibori looks at the baby's round legs. "Only milk," she says, and she laughs.
+> The next time a neighbor brings water for the baby, it is Bosibori who answers. "Thank you," she says. "You may give it to his mother."
+? Why did Bosibori want to give water?
+? What showed the family that the milk was enough?
+? What do people here give a baby in the first six months?
+p: "He is thirsty. Look at this heat."
+p: Agnes weighs Baraka. He is growing well on breast milk alone.
+page: Only Breast Milk, Day and Night
+p: Give only breast milk for the first six months. =ebf
+- It has all the food and water a baby needs, even in hot weather.
+p: DON'T give water, tea, porridge or other milk before six months. {no}
+- They bring germs that cause diarrhea, and they fill the baby's small stomach.
+- Give medicine or drops only when a health worker gives them for the baby.
+p: Feed whenever the baby wants, day and night, at least eight times in 24 hours.
+- Let the baby finish one breast, then offer the other.
+? What do you do when people say your baby is thirsty?
+page: Making It Possible
+p: The more the baby suckles, the more milk you make.
+- If you fear your milk is not enough, feed more often. Ask Nyaboke, or a mother like her, to sit with you.
+- A baby who is growing and wets often is getting enough.
+p: Plan for the days when you work away from home.
+- Someone can bring the baby to you. You can also press out milk into a clean covered cup, and the person at home feeds it by cup.
+p: The family can cook, carry water and do other work, so that she can sit and feed.
+- A breastfeeding mother needs two extra meals or snacks a day, and plenty to drink.
+? What work could someone else do in your home, so that the mother can feed?
+i: Breast pain.|Sore nipples often mean that the baby is not taking enough of the breast into the mouth. Ask the CHW to watch a feed. A hot, red, painful breast with fever needs a health worker the same day.
+act: The Kind "No"
+1 In pairs, one person is a visitor who offers the baby water, tea or porridge. The other is Kerubo, Ombati or Bosibori.
+1 Practice declining kindly. For example: "Thank you. The nurse told me my milk is his water."
+1 Change roles. Ask three pairs to show the group.
+1 Ask a mother who gave only breast milk to say what helped her.
+r: The answer is easier when a husband or grandmother gives it too.
+b: My milk is not enough.|Feed more often, day and night. Ask the CHW to weigh the baby and watch a feed.
+b: I must go back to work at the market.|Feed before you leave and when you return. Have the baby brought to you, or leave pressed-out milk.
+b: My mother-in-law gives water when I am away.|Invite her to this lesson. Show her how well the baby is growing.
+b: The baby cries a lot.|Babies cry for many reasons: heat, cold, tiredness, or wanting to be held. Put the baby to the breast first.
+c: I commit to give only breast milk until six months.
+c: I commit to feed at least eight times, day and night.
+c: I commit to bring the baby to his mother at the market.
+c: I commit to answer for my wife when someone offers the baby water.

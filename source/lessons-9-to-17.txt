@@ -1,0 +1,455 @@
+# 9|Vaccines on Time|vaccines-on-time
+others: fathers, and grandparents
+mat: Attendance register; The child health cards that mothers bring; A calendar for the coming months
+game: Birthdays in Order|Without speaking, everyone lines up or changes seats in the order of the months in which they were born.;;When the group is ready, each person says her month aloud.;;Move anyone who is in the wrong place, and clap for the group.|Dates matter. Each vaccine also has its own date, and today we will find the next one for each child.
+key: take the child for every vaccine on the date on the card; keep the card safe; a mild fever or sore leg is normal; the father goes to at least one visit
+story: The Sore Leg
+> Baraka has had his six-week vaccines. That evening he is a little hot, and his leg is sore. An uncle who is visiting shakes his head. "He was well this morning. The injection has made him ill."
+> Ombati is not sure what to think. By the next evening Baraka is well again.
+> When the next date comes, Ombati says, "I will go too." He asks the nurse about the fever. "It is a sign that his body is learning to fight the disease," she says. "It passes in a day or two. The illness itself would be far worse."
+> On the way home they meet Mogaka with his own child on his shoulders. "You too?" says Ombati. "Every time," says Mogaka.
+> At home, Ombati marks the next date where everyone can see it. When the uncle visits again, it is Ombati who explains.
+? What worried the uncle?
+? What helped Ombati to feel sure?
+? What do people here say about vaccines?
+p: "The injection has made him ill."
+p: Ombati goes to the next visit, and asks the nurse.
+page: Every Vaccine, on Its Date
+p: Vaccines protect your child from measles, pneumonia, diarrhea, polio and other diseases that kill. =vax
+- Each vaccine works best at the age shown on the card.
+p: Look at the card for the next date, and go on that day.
+- Some vaccines need several doses. One dose alone does not give full protection.
+p: A mild fever or a sore leg afterwards is normal, and passes in a day or two.
+- Hold the baby and breastfeed often. Put nothing on the place of the injection.
+- Go to the facility if the fever is high or lasts more than two days, or if the child has a fit, cannot feed, or worries you.
+? What is the next date on your child's card?
+page: Making Sure It Happens
+p: Fathers go too. =partner
+- A father who goes to a vaccination visit hears when the next dose is due, and can help the family to get there on time.
+p: Keep the card safe and dry, and take it to every visit.
+- Take it even when the visit is for another reason.
+p: If you missed a date, go anyway. The nurse will help you to catch up.
+- A child with a mild cough or cold can still be vaccinated. Let the nurse decide.
+? Who could you walk with, so that neither of you forgets?
+i: Local coverage.|Say that most children in this area complete their vaccines only if the project's own survey results show it.
+i: Schedule.|[Adapt: the national schedule, which in Kenya includes vaccines at birth, 6, 10 and 14 weeks, 6 months, 9 months and 18 months, among others.] Use the dates on the child's own card.
+act: Find the Next Date
+1 Ask each mother to open her child's card. In pairs, find the last vaccine given and the next one due.
+1 Mark the dates on the calendar. Look for mothers with the same day, who can go together.
+1 If a vaccine has been missed, agree on a day this week to go.
+1 If someone has no card, help her to plan a visit to the facility to have a new one made.
+r: The dates are for the whole family to know.
+b: The child had a fever last time.|A mild fever is normal and passes. The diseases are much more dangerous.
+b: They will scold me, because I missed the date.|Go with a friend or with your Volunteer. The nurse would rather see the child late than never.
+b: I heard that vaccines cause infertility.|They do not. The same vaccines have been used for many years around the world. Invite the nurse to answer questions.
+b: There was no vaccine when I went.|Ask when to come back, and tell your Volunteer, so that the CHW can check that it has arrived.
+c: I commit to take my child on the next date on the card.
+c: I commit to go with my wife to the next vaccination.
+c: I commit to keep the card in a dry, safe place.
+c: I commit to walk with my neighbor on vaccination day.
+
+# 10|Spacing the Next Pregnancy|spacing-pregnancy
+others: husbands
+mat: Attendance register; Three stones; Sample methods to show, if the nurse or CHW can bring them
+game: Room on the Mat|Three people sit on a mat with space between them. Ask how they feel.;;Invite three more to sit very close beside them on the same mat. Ask again.;;Everyone returns to her own place.|It is easier to care for each person when there is space. Today we will talk about space between births.
+key: wait at least two years after a birth before the next pregnancy; go to the facility as a couple before the baby is six months old; breastfeeding alone protects only under three conditions
+story: Before It Was Too Soon
+> Baraka is three months old. Kerubo and Nyaboke are hanging out washing. "I am breastfeeding," says Kerubo, "so I cannot become pregnant yet."
+> "I thought so too," says Nyaboke. "My first was only seven months old when I became pregnant again. I was so tired, and she was still so small. This time Mogaka and I went to the nurse at the six-week check."
+> That evening Kerubo speaks with Ombati. At first he says nothing. Then he says, "I want you to be strong, and I want this one to grow well. Let us go and ask."
+> The nurse lets them see and handle each method. She answers Ombati's questions, and Kerubo's. They choose one together.
+> On the road home, Ombati says, "I thought this was only women's business." Kerubo smiles. "Now you know better," she says.
+? Why did Kerubo think she could not become pregnant?
+? What did Nyaboke wish she had known?
+? How do couples here decide when to have the next child?
+p: "I thought so too," says Nyaboke.
+p: Kerubo and Ombati choose together.
+page: Give Each Child Time
+p: Wait at least two years after a birth before the next pregnancy.
+- The mother's body recovers. The baby is breastfed longer and gets more care. The next baby is less likely to be born early or small.
+p: Breastfeeding alone protects only when three things are all true.
+- The baby is under six months. The baby takes only breast milk, day and night. Your monthly bleeding has not returned.
+- When one of these changes, you can become pregnant, even before you see any bleeding.
+p: Go to the health facility as a couple before the baby is six months old.
+- You can ask at the six-week check, or at any vaccination visit.
+? What do people here say is a good time between births?
+page: Choosing a Method Together
+p: Many safe methods exist. The health worker helps each couple to choose. =fp
+- Injections, implants, pills, the coil and condoms can all be stopped when you want another child.
+- Some methods suit a breastfeeding mother better in the first months. The nurse knows which.
+p: Look at them, ask questions, and choose the one that suits you.
+- If a method causes problems, go back. You can change to another.
+- Condoms also protect against HIV and other infections.
+p: Talk about it at home, at a calm time.
+- You do not have to decide today. The first step is only to go and ask.
+? How could a wife begin this talk with her husband? How could a husband begin it?
+i: Wording for each partner.|[For review: each partner organization approves how this lesson names and presents the methods before it is used.]
+i: Free choice.|No one may be pressed to use a method, or to use a particular one. If a woman says that it is not safe for her to raise this at home, do not press her. Tell her that the nurse can see her in private.
+act: Three Conditions, and a First Conversation
+1 Put down three stones: baby under six months, only breast milk, no monthly bleeding. Tell a short story, for example "Mary's baby is four months old and drinks some tea." Ask which stone must be taken away. Is Mary protected?
+1 Repeat with two more stories.
+1 In pairs, practice the first sentence of a talk between husband and wife. Change roles.
+1 Ask two pairs to share the sentence that worked best.
+r: If any stone is missing, breastfeeding alone does not protect her.
+b: Family planning makes a woman unable to have children.|The methods named today do not. After stopping injections it can take some months for fertility to return.
+b: My husband will not agree.|Invite him to the next visit, or ask a husband like Mogaka to talk with him.
+b: My religion does not allow some methods.|The nurse can explain several ways, and you can choose what fits your beliefs. You may wish to talk with your religious leader.
+b: I am afraid of side effects.|Ask the nurse what to expect. Most pass, and you can change to another method.
+c: I commit to talk with my husband or wife this week.
+c: I commit to go together to ask the nurse before the baby is six months old.
+c: I commit to ask my questions at the next vaccination visit.
+c: I commit to tell a neighbor what I learned about breastfeeding and pregnancy.
+
+# 11|Cough, Fast Breathing and Fever: Care the Same Day|cough-breathing-fever
+others: fathers, grandmothers, and anyone who minds a child
+mat: Attendance register; A phone or watch that shows seconds; Babies who come with their mothers
+game: Breathe Together|Sit comfortably. Put one hand on your belly, and breathe slowly in and out together five times.;;Now breathe quickly and lightly for a few breaths, then stop. If you feel dizzy, breathe normally.;;Watch your neighbor's chest. Ask what looks different.|We can see breathing when we look. Today we will learn when a child's breathing tells us to go for care.
+key: fast breathing or the lower chest pulling in means a health worker the same day; a fever means a malaria test the same or the next day; give all the medicine on every day stated
+story: Kerubo Lifts His Shirt
+> Baraka is four months old. Yesterday he had a cough. This morning he is breathing fast. Bosibori brings a bunch of herbs. "We will boil these," she says. "Wait until tomorrow."
+> Kerubo remembers what Agnes showed the group. She lifts Baraka's shirt and looks at his chest. With each breath, the lower part pulls in.
+> "Mother, look," she says. Bosibori bends down and looks for a long time. Then she puts the herbs aside. "Take the money from the tin," she tells Ombati.
+> At the facility the nurse listens to his chest. "It is pneumonia," she says. "You came the same day. That is why this medicine will work."
+> On the third day Baraka is laughing again, and Kerubo puts the medicine away. "Not yet," says Ombati. "She said five days."
+? What did Kerubo see when she lifted Baraka's shirt?
+? What made Bosibori change her mind?
+? What do families here do first when a child has a cough and fast breathing?
+p: His lower chest pulls in with each breath.
+p: The nurse sees Baraka the same day.
+page: Fast or Difficult Breathing
+p: Fast breathing, or the lower chest pulling in, is a sign of pneumonia. =pneu
+- Lift the shirt and look while the child is calm. If the breathing looks fast, or the chest pulls in, that is enough to go.
+p: Take the child to a health worker the same day.
+- Pneumonia can kill within days.
+- Go at once if the child has blue lips, is struggling to breathe, or is younger than two months.
+p: Give all the medicine, on every day the health worker tells you, even when the child seems better.
+- Stopping early can let the illness come back.
+? Where would you take a child who is breathing fast? How would you get there?
+page: Fever, and Signs to Go at Once
+p: A child with a fever needs a malaria test the same day or the next day. =fever
+- If the test shows malaria, give the full course of medicine, on every day stated.
+- A baby younger than two months with a fever must be seen at once.
+p: Go at once, by day or night, for fits, a child who is very sleepy or cannot be woken, a child who cannot drink or breastfeed, or repeated vomiting.
+- During a fit, lay the child on one side. Put nothing in the mouth.
+p: Keep breastfeeding, and give extra fluids and food to a child over six months.
+- A sick child may take only a little at a time. Offer often.
+? What is different between a child who can wait for the morning and one who cannot?
+i: Malaria.|[Leave out the malaria test where the Register's malaria setting is off. A child with a fever still needs a health worker.]
+i: Cough medicine and antibiotics.|Do not give a child antibiotics left from another illness, or cough medicine from a shop. The health worker chooses the medicine and the dose for the child's age and weight.
+act: Look at the Chest
+1 Ask mothers with calm babies to lift the baby's shirt. Everyone watches the chest and belly move for one minute.
+1 The Volunteer shows normal breathing with her own shoulders and chest, then fast breathing.
+1 Point to where the lower chest pulls in: just below the ribs.
+1 Ask each person to say what she would do, and how soon, if she saw fast breathing tonight.
+r: You do not need to count the breaths. If you are worried, go.
+b: The herbs worked for my older children.|Many coughs pass by themselves. Fast breathing is different, and it needs medicine from a health worker.
+b: We have no money today.|Use the tin from the birth plan, and keep adding to it. Ask whether care for young children is free at the facility.
+b: The child looks better, so I stopped the medicine.|Finish every dose. Ask someone at home to remind you.
+b: The shop sold me medicine for fever.|A shop cannot see whether it is malaria or pneumonia. Go for the test.
+c: I commit to lift my child's shirt and look when there is a cough.
+c: I commit to go the same day for fast breathing.
+c: I commit to give the medicine on every day stated.
+c: I commit to keep money in the tin for a sick child.
+
+# 12|Diarrhea: ORS, Zinc and Feeding|diarrhea-ors-zinc
+others: fathers, grandmothers, and anyone who minds a child
+mat: Attendance register; Soap, water and a basin; Packets of oral rehydration solution (ORS), one for each small group; Safe drinking water, a clean container marked for the amount on the packet, spoons and cups
+game: The Leaking Cup|One person holds a cup with a small hole, and another pours water in slowly.;;Ask, "What happens if we stop pouring?" Then stop, and watch the cup become empty.;;Pour again, a little at a time, and watch it stay full.|A child with diarrhea loses water in the same way. Today we will learn how to put it back.
+key: give ORS after every loose stool; give zinc every day for 10 days; keep breastfeeding and feeding
+story: "Do Not Give Her Anything"
+> Nyaboke's daughter is 14 months old. Since last night she has had watery stools. A relative takes away her cup and bowl. "Give her nothing," she says. "Then it will dry up."
+> Nyaboke looks at her daughter's tired face. She remembers the leaking cup from the Neighbor Group.
+> She washes her hands and mixes a packet of ORS with safe water, as Mokeira showed her. She gives small sips with a spoon, again and again. When the child vomits, she waits ten minutes and goes on more slowly.
+> She gives the zinc as well, and keeps breastfeeding. By evening the child asks for food. Mogaka feeds her from her own bowl.
+> On the fourth day the diarrhea has stopped. "Six more days of zinc," says Nyaboke. The relative has been watching. "Show me how you mix it," she says.
+? Why did the relative take the cup away?
+? What did Nyaboke do when the child vomited?
+? What do people here do when a child has diarrhea?
+p: "Give her nothing. Then it will dry up."
+p: Nyaboke gives small sips, again and again.
+page: ORS and Zinc
+p: Mix one packet of ORS with exactly the amount of safe water written on the packet.
+- Wash your hands first. Too little water is dangerous for the child, and too much makes it weaker.
+- Cover it, and use it within 24 hours. Then throw away what is left and mix a new packet.
+p: Start ORS with the first loose stool, and give it after each one. =ors
+- Give small sips with a spoon or from a cup. If the child vomits, wait ten minutes and go on more slowly.
+p: Give zinc once a day for 10 days, even after the diarrhea stops.
+- Give the amount the health worker tells you for the child's age. Dissolve a tablet in a little breast milk or ORS on a spoon.
+? How will you remember the zinc on every one of the ten days?
+i: ORS packets.|[Adapt: the size of the packet sold locally. Some are mixed with one liter of water and others with half a liter or less.]
+i: Zinc.|[Needs clinical review: the World Health Organization's 2024 guideline suggests a daily dose of 5 mg, which is lower than the 10 to 20 mg used before. Follow the national guideline and the product supplied. The number of days is also given as 10 to 14.]
+page: Food, and Signs to Go at Once
+p: Keep breastfeeding and feeding. Give extra food for two weeks afterwards.
+- Food helps the gut to heal. The child has lost weight and needs to gain it back.
+- A baby under six months takes only breast milk, more often, and ORS as the health worker advises.
+p: Go at once for blood in the stool, sunken eyes, a child who cannot drink or vomits everything, or a child who is very sleepy.
+- Also go if the baby is younger than two months, or if the diarrhea does not improve in three days or lasts 14 days.
+p: Keep giving sips of ORS on the way, if the child is awake and can drink.
+- Never pour liquid into the mouth of a child who is very sleepy or having a fit.
+? Which sign would make you leave at once?
+i: Medicines to avoid.|Do not give medicine to stop diarrhea, or antibiotics, unless a health worker prescribes them. Medicines that stop diarrhea can harm young children.
+act: Mix It Yourself
+1 In small groups, wash hands with soap.
+1 Read the packet together, or ask the Volunteer what it says. Measure exactly that amount of safe water in the marked container.
+1 Empty the whole packet into the water, stir until it dissolves, and let everyone taste a little. It should taste no saltier than tears.
+1 Each woman shows how she will give it with a spoon, and says what she will do if the child vomits.
+r: One whole packet, and the full amount of water.
+b: ORS does not stop the diarrhea.|ORS puts back the water and salts. That is what keeps the child alive while the diarrhea passes.
+b: We have no container of the right size.|Bring a bottle or jug, and mark the right level on it together with the Volunteer.
+b: The child will not drink it.|Offer a spoon every one or two minutes. Let someone else take a turn.
+b: The packets are far away.|Keep two packets at home. Your Volunteer can tell you where to get them.
+c: I commit to keep two packets of ORS and a course of zinc at home.
+c: I commit to give zinc for all 10 days.
+c: I commit to keep breastfeeding and feeding a child with diarrhea.
+c: I commit to teach my mother-in-law how to mix ORS.
+
+# 13|Clean Hands and Safe Water|clean-hands-safe-water
+others: fathers, grandparents, and older children
+mat: Attendance register; A 5-liter jerrycan, two forked sticks, a cross stick, string, a nail and soap on a string; The water treatment product sold locally
+game: Shake Hands|Before the meeting, the leader rubs a little ash or flour on one hand, without telling anyone.;;She greets one person with a handshake, and everyone greets others in the circle.;;Ask everyone to look at her hands, and see how far the ash has traveled.|Germs travel in the same way, but we cannot see them.
+key: wash hands with soap at the important times; keep a handwashing place by the latrine and by the cooking area; treat all drinking water and keep it covered
+story: Clear Water
+> Baraka is nearly five months old. "In a few weeks he starts to eat," says Kerubo. "Everything will go into his mouth."
+> Ombati finds an old jerrycan, some sticks and string. In an hour he has built a handwashing place beside the cooking area. Kerubo hangs up the soap.
+> Bosibori comes back from the spring. "This water is clear," she says. "We have drunk it all our lives." Kerubo pours some into a cup. "It is clear," she agrees. "But the nurse says that germs are too small to see. I will treat it for him."
+> Bosibori watches her add the drops and wait. "Treat mine too," she says after a moment. "My stomach has been troubling me."
+> The next Saturday Mogaka comes to look at the handwashing place. By evening he has built one at his own house.
+? Why does Kerubo want clean hands and safe water before Baraka starts to eat?
+? What did Bosibori say about the water from the spring?
+? Where do people in your home wash their hands? Is there soap?
+p: Ombati builds a handwashing place in an hour.
+p: "This water is clear. We have always drunk it."
+page: Clean Hands
+p: Wash hands with soap and running water: after the latrine, after cleaning a child's bottom, before preparing food, and before eating or feeding a child. =hw
+- Water alone does not remove the germs.
+p: Set up one handwashing place by the latrine and one by the cooking area.
+- When water and soap are in the right place, everyone remembers.
+p: Rub all parts of the hands, and help children to wash theirs.
+- Palms, backs, between the fingers, thumbs and nails. Rub for as long as it takes to sing a short song.
+? At which of these times is it hardest to wash?
+page: Safe Water
+p: Treat all drinking water, even when it looks clear. =water
+- If treating all of it is too much, begin with the water for the youngest child.
+p: Boil it until it bubbles strongly, or add the treatment product as directed and wait 30 minutes, or use a filter.
+- Follow the amount on the label. Keep the product away from children.
+- If the water is cloudy, pour it through a clean folded cloth first.
+p: Keep it in a clean container with a lid. Pour it out, or use a tap.
+- Do not dip cups or hands into it.
+? Which way of treating water would suit your home?
+i: Water with chemicals.|Boiling and chlorine kill germs, but do not remove chemicals. If the project area has a known problem, such as fluoride, follow the advice of the public health office.
+i: Babies under six months.|They need no water at all. Breast milk has everything.
+act: Build One Together
+1 Hang the jerrycan from the cross stick between the two forked sticks. Make a small hole near the top with the nail.
+1 Tie the string from the neck of the jerrycan to a stick on the ground, so that a foot can tip it. Hang the soap beside it.
+1 Everyone washes with soap, one after another.
+1 Ask, "Who will build one this week? Who could help a neighbor who has no one to build it?"
+r: Agree where it will stand after the meeting, so that someone can use it from today.
+b: Soap is expensive.|One small piece kept only for hands lasts for weeks. Soapy water in a bottle lasts even longer.
+b: The children play with it and waste the water.|Give one child the task of filling it. Show the younger ones how to use it.
+b: Treated water tastes bad.|Leave it covered overnight and the taste becomes weaker. Check that the amount is right.
+b: Firewood is hard to find for boiling.|Use the treatment product, or a filter, instead.
+c: I commit to build a handwashing place this week.
+c: I commit to treat the drinking water every day.
+c: I commit to wash my hands before I feed my child.
+c: I commit to help my neighbor to build one.
+
+# 14|First Foods at Six Months|first-foods
+others: grandmothers, and fathers
+mat: Attendance register; Maize flour or the usual porridge flour, water, a pot and a fire; Foods to add: an egg, cooked beans, oil, groundnut paste, avocado; Bowls and spoons; Soap and water
+game: Feed Me Slowly|In pairs, one person is the baby and the other is the feeder with an empty spoon. The feeder looks away and hurries.;;Now the feeder faces the "baby," smiles, talks, and waits until the mouth opens.;;Change roles. Ask which felt better.|A baby learns to eat from the way we feed. Today we will learn what to give, and how.
+key: start soft, thick foods at six months and keep breastfeeding; make porridge thick enough to stay on the spoon and add something to it; feed with patience
+story: The Spoon Test
+> Baraka is six months old today. Bosibori has made porridge the way she always made it, thin enough to drink. Baraka pushes the first spoonful out with his tongue. It runs down his chin.
+> "He does not want food," says Kerubo. "He is not ready."
+> Nyaboke laughs kindly. "Mine did that for a week. She was learning." She stirs more flour into the porridge and cooks it until it is thick. She lifts the spoon and tips it. The porridge stays on.
+> "If it stays on the spoon, it stays in his stomach," she says. Kerubo adds a little mashed egg. Baraka opens his mouth.
+> The next morning Bosibori is up first. She lifts the spoon and tips it to see. "Thick," she says, and she reaches for the beans.
+? Why did Kerubo think that Baraka was not ready?
+? What did Nyaboke change?
+? What is the first food that babies here are given, and at what age?
+p: Thin porridge runs down his chin.
+p: Nyaboke shows a porridge that stays on the spoon.
+page: Thick, and with Something Added
+p: At six months, start soft, thick foods, and keep breastfeeding. =cf
+- Before six months a baby needs only breast milk. After six months, breast milk alone is no longer enough.
+p: Make the porridge thick enough to stay on the spoon.
+- A baby's stomach is small. Thin porridge fills it with water.
+p: Add something every time: mashed beans, egg, groundnut paste, avocado or a little oil.
+- Mash foods well. Mix groundnut paste into the porridge, and never give whole nuts to a young child, because the child can choke.
+? What is in your kitchen today that you could mash and add?
+page: How Often, and How
+p: Give two or three meals a day at first. From nine months give three or four, with one or two snacks.
+- Begin with two or three spoonfuls, and increase slowly.
+p: Feed with patience, from the child's own bowl.
+- Look at the child, and talk and smile. Do not force. If the child refuses, wait and try again.
+- Always stay with a child who is eating.
+p: Wash your hands and the child's hands with soap first.
+- Cook food well, and give it fresh. Throw away what has stood for more than two hours.
+? Who feeds the youngest child in your home?
+i: Honey.|Do not give honey before 12 months. It can cause a rare but serious illness.
+i: A child who is thin or not gaining weight.|Measure the arm with the MUAC tape, and refer the child as Lesson A explains.
+act: Cook a Thick Porridge
+1 Wash hands. Cook the porridge as people usually make it for a baby. Lift a spoonful and tip it. Does it stay?
+1 Add flour, mixed first with a little cold water, and cook until a spoonful stays on the spoon.
+1 Divide it into bowls. Each small group adds a different food and mashes it well.
+1 Let everyone taste. Children over six months can share, if their mothers agree and the child has eaten that food before.
+r: Tip the spoon each time you cook.
+b: Thick porridge will choke the baby.|Smooth, thick food without lumps is safe. Sit the baby up, and feed small amounts.
+b: I have no time to cook separately.|Take food from the family pot before you add pepper and salt, and mash it.
+b: The child spits it out.|The child is learning. Offer the same food again on another day, many times.
+b: Eggs are not for babies.|From six months, a well-cooked egg helps a baby to grow.
+c: I commit to start soft, thick foods when my baby is six months old.
+c: I commit to tip the spoon and check every time I cook porridge.
+c: I commit to add one food to the porridge each day.
+c: I commit to feed the child myself once a day.
+
+# 15|Many Kinds of Food, and Breastfeeding to Two Years|many-foods
+others: fathers, and grandmothers
+mat: Attendance register; From each household: one food that a child over six months can eat; Five leaves or cloths to mark the food groups
+game: Fruit Salad|Sit in a circle. Give each person the name of a food in turn: egg, bean, pumpkin, green leaf.;;The leader calls one name, and everyone with that name changes seats. Those who cannot move easily stay seated and clap.;;When the leader calls "Mixed plate!" everyone changes seats.|A child's bowl should also be mixed. Today we will see how.
+key: give foods from at least five groups each day; a little egg, fish, meat or milk every day; keep breastfeeding to two years or beyond
+story: Three Eggs
+> Baraka is nine months old. At most meals he eats plain porridge, or ugali with a little broth. The hens lay well, and Ombati sells the eggs at the gate.
+> Agnes measures Baraka. "He is healthy," she says, "but he has gained little this month. What did he eat yesterday?" Kerubo tells her. Agnes asks, "And who eats the eggs?"
+> That evening Ombati looks at the tray of eggs. "I sell them to buy food," he says slowly, "and the best food is going out of the gate."
+> He and Kerubo count together. They will sell most of the eggs and keep three each week for Baraka. With some of the money they will buy a small bag of dried fish.
+> The next day Baraka has egg in his porridge. He eats all of it, and looks for more.
+? What did Agnes ask that made Ombati think?
+? What did the family decide?
+? In your home, which foods are sold, and which are kept for the children?
+p: Plain porridge for Baraka, and the eggs go out of the gate.
+p: Kerubo and Ombati keep some eggs for Baraka.
+page: Many Kinds of Food Each Day
+p: Each day, add foods from different groups to the child's bowl. =mdd
+- One spoonful of something from another group at each meal is a good start.
+p: Give foods from at least five groups.
+- Animal foods such as egg, fish, meat and milk. Beans or groundnuts. Dark green leaves and orange fruits and vegetables. Other fruits and vegetables. Porridge, ugali, potatoes or bananas. Breast milk counts too.
+p: Give a little egg, fish, meat or milk every day.
+- Small amounts help the child to grow and to learn. Take out bones, and mash or grind dried fish.
+? Which groups did your child eat from yesterday? Which was missing?
+page: Keep Breastfeeding, and Leave Out the Sweet Things
+p: Keep breastfeeding until the child is two years old or older, together with family foods. =bf
+- Breast milk still gives food and protection against illness in the second year.
+p: Breastfeed more often when the child is ill.
+- A sick child who refuses food will often still take the breast.
+p: DON'T fill the child with sweet drinks, biscuits or crisps. {no}
+- They take away hunger without building the body, and they damage the teeth. Give fruit instead.
+? What small snack could you give in place of biscuits?
+i: Food groups.|[For review: the foods and prices in the project area.] The international measure of children's diets counts eight groups, including breast milk, and a child should eat from at least five of them each day.
+i: Breastfeeding in a new pregnancy.|Most women can go on breastfeeding while pregnant. Ask the nurse.
+act: Fill the Bowl
+1 Put the five leaves on the ground, one for each group of foods. Each person puts her food beside the right leaf.
+1 In small groups, plan one day of meals and snacks for a child of ten months, with foods from at least five groups.
+1 Each group says its plan aloud. The others say what it costs, and where the food comes from.
+1 Ask each mother to name one food she will add tomorrow.
+r: Use what grows here and what is already in the home.
+b: Eggs and fish are too expensive.|A child needs only a little. Keep a few eggs each week, or buy a small bag of dried fish.
+b: The child likes only porridge.|Mix a small spoonful of the new food into the porridge. Offer it again on other days.
+b: My husband decides what is sold.|Tell him what the CHW said, or invite him to this lesson. Count the eggs together.
+b: People say that breastfeeding a child who can walk is wrong.|Breast milk still protects the child. Many healthy children here breastfeed into the second year.
+c: I commit to add one new food to my child's bowl tomorrow.
+c: I commit to keep some eggs each week for the child.
+c: I commit to breastfeed until my child is two.
+c: I commit to give fruit in place of biscuits.
+
+# 16|The Latrine, and a Child's Stool|latrine-child-stool
+others: fathers, grandfathers, and older children
+mat: Attendance register; Four small stones or drawings for flies, feet, fingers and food; A pot or an old basin
+game: The Fly's Journey|One person is the fly. She "lands" by touching the shoulder of someone seated, and says where she is: "I am on the path.";;That person becomes the fly and lands on the next place: "I am on the cooking pot.";;Continue until the fly has landed on the child's food.|Now we know where the fly has been. Today we will learn how to stop its journey.
+key: everyone uses the latrine, every time; keep the latrine clean and the hole covered; put a child's stool in the latrine and wash hands with soap
+story: Everything Goes into His Mouth
+> Baraka is ten months old. He crawls everywhere, and everything he finds goes into his mouth. Today it is a stone from the place where the hens scratch.
+> Kerubo runs to him. An old neighbor laughs. "Children eat soil. And a little one's stool is harmless. It is only milk."
+> "I thought so too," says Nyaboke, who is passing. "The CHW told us that it carries as many germs as ours." She has a small pot in her hand. She empties it into the latrine, then washes her child's hands, and her own.
+> That evening the father-in-law walks round their own latrine. The slab is cracked, and there is no cover. "This is where the flies come from," he says. He takes off his jacket.
+> By the next afternoon he and Ombati have mended the slab and made a lid with a long handle. "Now," says the father-in-law, "everyone will use it. I will go first."
+? What did the old neighbor say about a child's stool?
+? What made the father-in-law decide to repair the latrine?
+? Where does a young child's stool go in most homes here?
+p: Baraka puts a dirty stone in his mouth.
+p: The father-in-law leads the repair.
+page: Everyone Uses the Latrine
+p: Stool left in the open reaches food and water through flies, feet and hands. A latrine stops it. =lat
+- Even one household that uses the bushes can make its neighbors ill.
+p: Keep the latrine clean, and the hole covered.
+- A lid keeps flies out. Sweep every day. A little ash reduces the smell.
+p: Every member of the household uses it, every time, and washes hands with soap afterwards.
+- Make it safe for older people and for children: a firm slab, a small hole, and something to hold.
+? What stops some people from using a latrine here?
+page: A Child's Stool
+p: Put the child's stool in the latrine straight away. =feces
+- It carries as many germs as an adult's.
+- Wash the pot, and pour the dirty water into the latrine too.
+p: Wash your hands and the child's hands with soap.
+- Wash after you clean the child's bottom, every time.
+p: A child who can walk can learn to use a pot, and then the latrine.
+- Praise the child. Do not punish accidents.
+- Keep a young child away from an uncovered hole.
+? Where will you keep the pot so that it is quick to use?
+i: Animals.|The stool of hens and other animals also carries germs. Keep a clean mat or a fenced space where a crawling child can play, away from the animals.
+i: Families without a latrine.|Help them to choose a place, away from and downhill of the water source, and ask the CHW or public health officer about the soil and the depth. Until it is ready, they can agree to share a neighbor's.
+act: Block the Path
+1 Put a stone for "stool in the yard" at one end and one for "the child's mouth" at the other. Place the four stones between them: flies, feet, fingers, food.
+1 For each stone, ask how the stool travels that way. Let the group give examples from daily life.
+1 Ask which practice blocks each path: a covered hole, the child's stool in the latrine, handwashing, covered food, a clean place to play. Take the stone away when the group has named one.
+1 Walk together to look at a latrine nearby, if the family agrees. Praise what is good, and name one next step.
+r: Each blocked path protects the child. All of them together protect best.
+b: We have no money to build a latrine.|Start with local materials. Two or three neighbors can dig together.
+b: The latrine smells, so people use the bushes.|Add ash, sweep daily and keep the lid on.
+b: The children are afraid of the hole.|Use a pot, and empty it into the latrine. Make a small, safe hole for older children.
+b: The soil collapses when it rains.|Ask the public health officer about lining the pit and raising the slab.
+c: I commit to put my child's stool in the latrine every time.
+c: I commit to make a cover for the latrine this week.
+c: I commit to help my neighbor to dig.
+c: I commit to keep a clean place for the baby to crawl.
+
+# 17|Vitamin A, Deworming and the Vaccines after Nine Months|vitamin-a-deworming
+others: fathers, and grandparents
+mat: Attendance register; The child health cards that mothers bring; A calendar with the date of the next child health day
+game: What Do You Remember?|Sit in a circle and pass a stone while everyone sings.;;When the singing stops, the person with the stone names one practice from any earlier lesson, and who in her family helps with it.;;Continue until at least ten practices have been named.|Look how much this group knows. Today we will learn how to protect our children until they are five.
+key: vitamin A every six months from six months to five years; deworming every six months from 12 months; the measles-rubella vaccine at nine and 18 months; the card taken each time
+story: In the Middle of the Harvest
+> Baraka is 18 months old. It is harvest time, and everyone is in the field from morning to night. Mokeira comes along the path to find them. "Tomorrow is child health day," she says. "Baraka is due for his vaccine, vitamin A and deworming."
+> Kerubo wipes her face. "I thought the vaccines finished in the first year. And the maize cannot wait."
+> "The maize can spare me," says Ombati. In the morning he puts Baraka on his shoulders, takes the card and walks to the facility alone. Two men greet him on the road. One of them turns round and goes home to fetch his own child.
+> Six months later, Baraka is two. A young neighbor sits with Kerubo under the tree. She thinks she is pregnant, and she plans to wait until it shows.
+> Kerubo smiles. "I nearly waited too," she says. "Shall we go together on market day?"
+? Why did Kerubo think that Baraka was finished with vaccines?
+? What happened when the other men saw Ombati?
+? What has changed for Kerubo since the first lesson?
+p: The family is busy with the harvest. Mokeira reminds them.
+p: Now it is Kerubo who helps a neighbor to start early.
+page: Every Six Months
+p: Vitamin A every six months, from six months to five years. =vita
+- It protects the eyes, and helps the body to fight measles and diarrhea.
+- It is a few drops in the mouth, with no injection.
+p: Deworming medicine every six months, from 12 months. =deworm
+- Worms take the child's food and blood. A child with worms grows slowly and tires easily.
+- The health worker gives the right dose for the child's age, and crushes the tablet for a young child.
+p: Shoes, clean hands and the latrine help to keep worms away.
+- Some worms enter through the skin of bare feet.
+? When did your child last have vitamin A?
+page: The Card Is Not Finished
+p: The measles-rubella vaccine is given at nine months and again at 18 months.
+- Measles can kill, and can leave a child blind or deaf. The second dose protects children whom the first did not.
+p: Anyone in the family can take the child. Bring the card each time.
+- A father, a grandmother or an aunt can go when the mother cannot.
+p: Go on until the child is five.
+- Children of two, three and four still need vitamin A and deworming every six months.
+? Who else in your family could take the child?
+i: Schedule and doses.|[Needs clinical review: follow the national schedule for vaccines after nine months, for vitamin A, and for the age at which deworming begins.] Do not give vitamin A capsules at home. Too much can harm a child.
+i: After the last lesson.|The CHW decides with the Volunteers what comes next, for example repeating Lesson 1 for women who are newly pregnant.
+act: The Next Date, and Looking Back
+1 In pairs, find on each child's card the date of the last vitamin A, the last deworming, and the last vaccine. Work out when the next ones are due.
+1 Mark on the calendar the next child health day and who will take each child.
+1 Ask each person to recall one commitment from an earlier lesson that she has kept, and to say who helped her.
+1 Clap for every person. Thank the husbands, grandmothers and grandfathers who came.
+r: Ask a newly pregnant woman whether she would like someone to go with her to her first antenatal contact.
+b: My child is big now and does not need it.|Children need vitamin A and deworming until they are five.
+b: We are too busy in the season.|Decide now who will go. One person can take several children, with their cards.
+b: I never know the date.|Your Volunteer will tell you. Ask someone with a phone to set a reminder.
+b: The card is lost.|Ask the nurse for a new one. The facility may have a record.
+c: I commit to take my child for vitamin A and deworming every six months.
+c: I commit to go for the measles-rubella vaccine at 18 months.
+c: I commit to take my neighbor's child when I take my own.
+c: I commit to help a newly pregnant woman to start antenatal care early.
